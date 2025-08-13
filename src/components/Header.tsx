@@ -24,12 +24,12 @@ export default function Header() {
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-40 transition-colors ${scrolled ? "bg-background/80 backdrop-blur border-b border-border" : "bg-transparent"}`}>
-      <nav className="container mx-auto px-4 h-16 flex items-center justify-between">
+      <nav className="container mx-auto px-3 sm:px-4 h-14 md:h-16 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2 font-bold text-lg">
           <img src="/favicon.svg" alt="Logo nutrição" className="h-7 w-7" />
           <span>Katharine Nicoli</span>
         </a>
-        <ul className="hidden md:flex gap-6 text-sm">
+        <ul className="hidden md:flex gap-5 lg:gap-6 text-sm">
           {LINKS.map(link => (
             <li key={link.href}>
               <a href={link.href} className="text-muted-foreground hover:text-foreground transition-colors">

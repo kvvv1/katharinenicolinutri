@@ -4,7 +4,7 @@ type SectionProps = { id?: string };
 
 const AboutSection = ({ id }: SectionProps) => {
   return (
-    <section id={id} className="py-20 gradient-section">
+    <section id={id} className="py-14 md:py-20 gradient-section">
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -13,7 +13,7 @@ const AboutSection = ({ id }: SectionProps) => {
           <div className="w-24 h-1 bg-primary mx-auto mb-8"></div>
         </div>
         
-		<div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+		<div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-10 lg:gap-16 items-center">
           <div className="space-y-8 animate-slide-up">
             <div className="space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">

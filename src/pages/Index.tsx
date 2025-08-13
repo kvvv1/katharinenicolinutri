@@ -10,7 +10,7 @@ import ModalitiesSection from "@/components/ModalitiesSection";
 
 const Index = () => {
   return (
-    <div className="min-h-screen pt-16 md:pt-16">
+    <div className="min-h-screen pt-14 md:pt-16">
       <Header />
       <HeroSection />
       <AboutSection id="sobre" />

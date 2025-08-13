@@ -7,8 +7,8 @@ type HeroSectionProps = {
 
 const HeroSection = ({ imageSrc = "/katharine.png" }: HeroSectionProps) => {
   return (
-		<section className="min-h-screen gradient-hero flex items-center relative overflow-hidden">
-			<div className="container mx-auto px-4 py-16 md:py-20 grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
+		<section className="min-h-[80vh] md:min-h-screen gradient-hero flex items-center relative overflow-hidden">
+			<div className="container mx-auto px-3 sm:px-4 py-10 md:py-20 grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
         <div className="space-y-8 animate-fade-in">
           <div className="space-y-6">
 					<h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight text-foreground">
@@ -19,7 +19,7 @@ const HeroSection = ({ imageSrc = "/katharine.png" }: HeroSectionProps) => {
 					</p>
           </div>
           
-				<div className="flex flex-col sm:flex-row gap-4">
+				<div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
 					<a href="#localizacao" className="inline-flex w-full sm:w-auto">
               <Button 
                 size="lg" 
@@ -60,7 +60,7 @@ const HeroSection = ({ imageSrc = "/katharine.png" }: HeroSectionProps) => {
           </div>
         </div>
         
-			<div className="relative animate-slide-up max-w-md w-full mx-auto lg:max-w-none">
+			<div className="relative animate-slide-up max-w-sm sm:max-w-md w-full mx-auto lg:max-w-none">
           <div className="relative rounded-3xl overflow-hidden shadow-soft">
             <img 
               src={imageSrc} 

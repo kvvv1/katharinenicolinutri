@@ -5,20 +5,18 @@ type HeroSectionProps = {
   imageSrc?: string;
 };
 
-const HeroSection = ({ imageSrc = "/anacarolina.avif" }: HeroSectionProps) => {
+const HeroSection = ({ imageSrc = "/katharine.png" }: HeroSectionProps) => {
   return (
 		<section className="min-h-screen gradient-hero flex items-center relative overflow-hidden">
 			<div className="container mx-auto px-4 py-16 md:py-20 grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
         <div className="space-y-8 animate-fade-in">
           <div className="space-y-6">
 					<h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight text-foreground">
-              Saúde integral, equilíbrio e performance{" "}
-              <span className="text-primary">de forma sustentável</span>
-            </h1>
+					  Seu <span className="text-primary">corpo</span> mudou. Sua <span className="text-primary">nutrição</span> também.
+					</h1>
 					<p className="text-lg md:text-2xl text-muted-foreground leading-relaxed max-w-2xl">
-              A nutricionista Ana Caroline Santiago ajuda você a alcançar seus objetivos com
-              uma abordagem acolhedora e personalizada.
-            </p>
+					  Planos personalizados para mulheres. <span className="text-primary">Conforto</span>, <span className="text-primary">energia</span> e <span className="text-primary">bem‑estar</span>.
+					</p>
           </div>
           
 				<div className="flex flex-col sm:flex-row gap-4">
@@ -45,19 +43,19 @@ const HeroSection = ({ imageSrc = "/anacarolina.avif" }: HeroSectionProps) => {
           <div className="flex flex-wrap gap-6 text-sm text-muted-foreground">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-primary rounded-full"></div>
-              <span>Emagrecimento saudável e sustentável</span>
+              <span>Menopausa e climatério: menos calorão e melhor sono</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-accent rounded-full"></div>
-              <span>Longevidade e qualidade de vida</span>
+              <span>TPM e SOP: menos inchaço e desconfortos</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-primary rounded-full"></div>
-              <span>Estilo de vida equilibrado</span>
+              <span>Equilíbrio hormonal e mais energia</span>
             </div>
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 bg-accent rounded-full"></div>
-              <span>Hipertrofia e ganho muscular</span>
+              <span>Atendimento acolhedor e personalizado</span>
             </div>
           </div>
         </div>
@@ -66,7 +64,7 @@ const HeroSection = ({ imageSrc = "/anacarolina.avif" }: HeroSectionProps) => {
           <div className="relative rounded-3xl overflow-hidden shadow-soft">
             <img 
               src={imageSrc} 
-              alt="Nutricionista Ana Caroline Santiago" 
+              alt="Nutricionista Katharine Nicoli" 
               className="w-full h-auto object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>

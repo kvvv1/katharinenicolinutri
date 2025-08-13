@@ -27,7 +27,7 @@ export default function Header() {
       <nav className="container mx-auto px-4 h-16 flex items-center justify-between">
         <a href="#" className="flex items-center gap-2 font-bold text-lg">
           <img src="/favicon.svg" alt="Logo nutrição" className="h-7 w-7" />
-          <span>Ana Caroline Santiago</span>
+          <span>Katharine Nicoli</span>
         </a>
         <ul className="hidden md:flex gap-6 text-sm">
           {LINKS.map(link => (

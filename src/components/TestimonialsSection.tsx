@@ -6,22 +6,22 @@ type SectionProps = { id?: string };
 const TestimonialsSection = ({ id }: SectionProps) => {
   const testimonials = [
     {
-      name: "Fernanda M.",
-      text: "Em 4 meses perdi 9 kg sem passar fome. O plano respeitou minha rotina corrida e aprendi a montar pratos equilibrados.",
+      name: "Mariana, 47",
+      text: "Com a Katharine, os calorões diminuíram e voltei a dormir bem. Me sinto outra pessoa.",
       rating: 5,
-      result: "−9 kg em 4 meses"
+      result: "Menos calorão e melhor sono"
     },
     {
-      name: "Rafael T.",
-      text: "Voltei a correr 10 km com energia e sem desconforto. A estratégia de pré e pós‑treino fez toda a diferença na recuperação.",
+      name: "Renata, 38",
+      text: "Reduzi o inchaço e ganhei energia para o dia. O plano encaixou na minha rotina.",
       rating: 5,
-      result: "Performance e recuperação otimizadas"
+      result: "Mais energia e leveza"
     },
     {
-      name: "Camila A.",
-      text: "Minha relação com a comida mudou. Acabei com o efeito sanfona e hoje tenho hábitos que consigo manter no dia a dia.",
+      name: "Ana Paula, 35",
+      text: "Tenho SOP e nunca tinha visto resultados assim. Me senti acolhida e confiante.",
       rating: 5,
-      result: "Hábitos sustentáveis"
+      result: "Sintomas da SOP sob controle"
     }
   ];
 

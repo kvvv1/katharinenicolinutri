@@ -1,4 +1,4 @@
-import { Heart, Activity, Leaf, Dumbbell, ClipboardList } from "lucide-react";
+import { Flame, Activity, Heart, Leaf } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 type SectionProps = { id?: string };
@@ -6,34 +6,28 @@ type SectionProps = { id?: string };
 const ServicesSection = ({ id }: SectionProps) => {
   const services = [
     {
-      icon: Heart,
-      title: "Emagrecimento saudável",
-      description: "Estratégias personalizadas para perder gordura com saúde e sem extremismos.",
-      features: ["Plano flexível", "Educação alimentar", "Resultados sustentáveis"]
+      icon: Flame,
+      title: "Reduzir calorão e inchaço",
+      description: "Estratégias para aliviar os desconfortos da menopausa e do dia a dia.",
+      features: ["Hidratação e fibras", "Ajustes térmicos", "Combate à retenção"]
     },
     {
       icon: Activity,
-      title: "Longevidade e qualidade de vida",
-      description: "Nutrição como pilar da saúde a longo prazo, energia e disposição no dia a dia.",
-      features: ["Prevenção ativa", "Rotina realista", "Bem-estar contínuo"]
+      title: "Mais energia e disposição",
+      description: "Plano alimentar possível que sustenta seu ritmo sem oscilações de humor.",
+      features: ["Combinações balanceadas", "Rotina realista", "Sono e recuperação"]
+    },
+    {
+      icon: Heart,
+      title: "Equilíbrio hormonal",
+      description: "Suporte nutricional para TPM, SOP e endometriose com foco em qualidade de vida.",
+      features: ["Anti-inflamatória", "Ciclo regulado", "Sintomas sob controle"]
     },
     {
       icon: Leaf,
-      title: "Estilo de vida equilibrado",
-      description: "Construção de hábitos e relação saudável com a comida, sem dietas restritivas.",
-      features: ["Flexibilidade", "Prazer em comer", "Autonomia"]
-    },
-    {
-      icon: Dumbbell,
-      title: "Hipertrofia e ganho muscular",
-      description: "Planejamento para aumento de massa magra e melhora da performance e recuperação.",
-      features: ["Periodização", "Ajustes por fase", "Composição corporal"]
-    },
-    {
-      icon: ClipboardList,
-      title: "Avaliação nutricional personalizada",
-      description: "Análise completa do seu histórico, hábitos e exames para traçar metas claras.",
-      features: ["Duração de 1 hora", "Anamnese aprofundada", "Plano inicial"]
+      title: "Menopausa com mais bem-estar",
+      description: "Acompanhamento acolhedor para climatério com foco em autonomia e conforto.",
+      features: ["Acolhimento", "Ajustes contínuos", "Resultados reais"]
     }
   ];
 
@@ -42,15 +36,15 @@ const ServicesSection = ({ id }: SectionProps) => {
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            <span className="text-primary">Especialidades</span>
+            <span className="text-primary">Problemas que eu resolvo</span>
           </h2>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            Abordagens para saúde integral, equilíbrio e performance
+            Foco em reduzir sintomas e recuperar sua qualidade de vida
           </p>
           <div className="w-24 h-1 bg-primary mx-auto mt-8"></div>
         </div>
         
-		<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 md:gap-8">
+				<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           {services.map((service, index) => (
             <Card 
               key={index} 

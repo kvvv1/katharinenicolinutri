@@ -9,10 +9,10 @@ const Footer = () => {
           <div className="space-y-6">
             <div>
               <h3 className="text-2xl font-bold text-foreground mb-3">
-                Ana Caroline Santiago
+                Katharine Nicoli
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Nutricionista dedicada à saúde integral, equilíbrio e performance — sem extremismos e com foco em longevidade.
+                Nutricionista especialista em saúde feminina 30+, com foco em menopausa, TPM, SOP e endometriose.
               </p>
             </div>
             
@@ -35,14 +35,14 @@ const Footer = () => {
                 <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                   <Phone className="h-4 w-4 text-primary" />
                 </div>
-                <span className="text-muted-foreground">(31) 99699-6685</span>
+                <span className="text-muted-foreground">031992922641</span>
               </div>
               
               <div className="flex items-center gap-3">
                 <div className="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center">
                   <Mail className="h-4 w-4 text-primary" />
                 </div>
-                <span className="text-muted-foreground">contato@anacarolinesantiago.com</span>
+                 <span className="text-muted-foreground">contato@nutrikatnicoli.com</span>
               </div>
               
               <div className="flex items-start gap-3">
@@ -50,7 +50,7 @@ const Footer = () => {
                   <MapPin className="h-4 w-4 text-primary" />
                 </div>
                 <div className="text-muted-foreground">
-                  <p>R. Silveira, 525 - Graça, Belo Horizonte - MG, 31140-000</p>
+                  <p>v - Av. Cristiano Machado, 1682 - sala 902 - Cidade Nova, Belo Horizonte - MG, 31170-024</p>
                   <p className="text-sm">Atendimento presencial e online</p>
                 </div>
               </div>
@@ -84,7 +84,7 @@ const Footer = () => {
         
         <div className="border-t border-border pt-8 text-center">
           <p className="text-muted-foreground">
-            © 2024 Ana Caroline Santiago - Nutricionista. Todos os direitos reservados.
+            © 2024 Katharine Nicoli - Nutricionista. Todos os direitos reservados.
           </p>
           <p className="text-sm text-muted-foreground mt-2">
             CRN: — • Brasil

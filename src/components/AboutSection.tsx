@@ -8,7 +8,7 @@ const AboutSection = ({ id }: SectionProps) => {
       <div className="container mx-auto px-4">
         <div className="max-w-4xl mx-auto text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Sobre a <span className="text-primary">Ana Caroline Santiago</span>
+            Sobre a <span className="text-primary">Katharine Nicoli</span>
           </h2>
           <div className="w-24 h-1 bg-primary mx-auto mb-8"></div>
         </div>
@@ -17,19 +17,18 @@ const AboutSection = ({ id }: SectionProps) => {
           <div className="space-y-8 animate-slide-up">
             <div className="space-y-6">
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Nutricionista apaixonada por nutrição e bem-estar, com foco em promover saúde integral,
-                equilíbrio e performance de forma sustentável.
+                Nutricionista especialista em <strong>saúde feminina 30+</strong>, com foco em <strong>menopausa, TPM, SOP e endometriose</strong>.
+                Meu atendimento é acolhedor, baseado em evidências e pensado para a sua rotina.
               </p>
               
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Acredito que a alimentação é a base para uma vida longa e de qualidade. Por isso, utilizo
-                uma abordagem personalizada, respeitando sua rotina, preferências e objetivos para
-                construir um estilo de vida equilibrado e possível no longo prazo.
+                Mais de <strong>500 mulheres</strong> já foram acompanhadas com resultados reais: menos inchaço e calorões,
+                mais energia e bem-estar — sem extremismos, com constância e leveza.
               </p>
               
               <div className="bg-accent/50 p-6 rounded-2xl border-l-4 border-primary">
                 <p className="text-xl font-medium text-foreground italic">
-                  "A nutrição vai além do prato: é pilar de longevidade, bem-estar e autonomia."
+                  "Cuidar de você é possível e prazeroso: a nutrição certa transforma sintomas em qualidade de vida."
                 </p>
               </div>
             </div>

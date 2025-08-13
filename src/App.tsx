@@ -21,7 +21,7 @@ const App = () => (
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
-      <FloatingWhatsApp phone="5531996996685" />
+      <FloatingWhatsApp phone="5531992922641" />
     </TooltipProvider>
   </QueryClientProvider>
 );

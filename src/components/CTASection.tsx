@@ -2,10 +2,10 @@ import { Button } from "@/components/ui/button";
 import { MapPin, Phone, MessageCircle } from "lucide-react";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 
-const ADDRESS = "R. Silveira, 525 - Graça, Belo Horizonte - MG, 31140-000";
-const PHONE_DISPLAY = "(31) 99699-6685";
-const WHATSAPP_NUMBER = "5531996996685";
-const WHATSAPP_MESSAGE = "Olá, gostaria de agendar uma consulta com a Ana Caroline Santiago.";
+const ADDRESS = "v - Av. Cristiano Machado, 1682 - sala 902 - Cidade Nova, Belo Horizonte - MG, 31170-024";
+const PHONE_DISPLAY = "031992922641";
+const WHATSAPP_NUMBER = "5531992922641";
+const WHATSAPP_MESSAGE = "Olá, Katharine! Gostaria de agendar uma consulta. Vim pelo site.";
 
 type SectionProps = { id?: string };
 
@@ -23,7 +23,7 @@ const CTASection = ({ id }: SectionProps) => {
               Agende sua consulta
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Atendimentos presenciais e online. Agende pelo WhatsApp e dê o primeiro passo rumo à sua saúde integral.
+              Atendimentos presenciais e online. Agende pelo WhatsApp e dê o primeiro passo rumo à sua saúde feminina.
             </p>
 
             <div className="space-y-4">
